@@ -75,7 +75,7 @@ export default function Home() {
                     priority
                     sizes="(min-width: 1024px) 560px, 100vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-r from-white/85 via-white/40 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-white/50 via-white/15 to-transparent" />
                 </div>
               </div>
             </div>

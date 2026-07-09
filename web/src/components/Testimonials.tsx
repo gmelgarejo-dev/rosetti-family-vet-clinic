@@ -10,15 +10,13 @@ export function Testimonials() {
           className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm"
         >
           <div className="mb-4 flex items-center gap-3">
-            <div className="relative h-11 w-11 overflow-hidden rounded-full border border-blue-100">
-              <Image
-                src={t.imageSrc}
-                alt={`Foto de ${t.name}`}
-                fill
-                className="object-cover"
-                sizes="44px"
-              />
-            </div>
+            <Image
+              src={t.imageSrc}
+              alt={`Foto de ${t.name}`}
+              width={44}
+              height={44}
+              className="h-11 w-11 rounded-full border border-blue-100 object-cover"
+            />
             <figcaption>
               <div className="text-sm font-semibold text-slate-900">{t.name}</div>
               <div className="text-xs text-slate-600">{t.role}</div>
@@ -32,4 +30,3 @@ export function Testimonials() {
     </div>
   );
 }
-
