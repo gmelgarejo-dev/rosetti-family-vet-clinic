@@ -1,0 +1,15 @@
+# dependencies & build
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/.vercel/
+
+# env (never commit secrets)
+**/.env.local
+**/.env*.local
+
+# debug / misc
+**/.DS_Store
+**/npm-debug.log*
+**/*.tsbuildinfo
