@@ -6,7 +6,7 @@ export function StickyCallBar() {
       <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="text-sm text-slate-700">
           <span className="font-semibold text-slate-900">
-            call to make an appointment
+            Llama para agendar una cita
           </span>
           <span className="mx-2 text-slate-300">|</span>
           <span className="text-slate-600">{SITE.address}</span>

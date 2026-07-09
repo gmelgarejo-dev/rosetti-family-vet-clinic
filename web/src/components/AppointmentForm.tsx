@@ -50,20 +50,20 @@ export function AppointmentForm() {
         const msg =
           data && "error" in data && typeof data.error === "string"
             ? data.error
-            : "We couldn't send your request. Please try again.";
+            : "No pudimos enviar tu solicitud. Intenta de nuevo.";
         setSubmit({ status: "error", message: msg });
         return;
       }
 
       setSubmit({
         status: "success",
-        message: "Request sent. We’ll contact you shortly to confirm.",
+        message: "Solicitud enviada. Te contactaremos pronto para confirmar.",
       });
       setForm(initialForm);
     } catch {
       setSubmit({
         status: "error",
-        message: "Network error. Please try again in a moment.",
+        message: "Error de red. Intenta de nuevo en un momento.",
       });
     }
   }
@@ -77,28 +77,28 @@ export function AppointmentForm() {
     >
       <div className="mb-4">
         <h3 className="text-lg font-semibold text-slate-900">
-          Make an appointment
+          Agendar una cita
         </h3>
         <p className="text-sm text-slate-600">
-          Leave your details and we’ll get back to you as soon as possible.
+          Déjanos tus datos y te responderemos lo antes posible.
         </p>
       </div>
 
       <div className="grid gap-3">
         <label className="grid gap-1 text-sm">
-          <span className="font-medium text-slate-700">Name</span>
+          <span className="font-medium text-slate-700">Nombre</span>
           <input
             required
             value={form.name}
             onChange={(e) => updateField("name", e.target.value)}
             className="h-11 rounded-xl border border-blue-100 px-3 outline-none ring-blue-200 focus:ring-4"
-            placeholder="Your full name"
+            placeholder="Tu nombre completo"
             autoComplete="name"
           />
         </label>
 
         <label className="grid gap-1 text-sm">
-          <span className="font-medium text-slate-700">Phone</span>
+          <span className="font-medium text-slate-700">Teléfono</span>
           <input
             required
             value={form.phone}
@@ -111,26 +111,26 @@ export function AppointmentForm() {
         </label>
 
         <label className="grid gap-1 text-sm">
-          <span className="font-medium text-slate-700">Email</span>
+          <span className="font-medium text-slate-700">Correo electrónico</span>
           <input
             required
             type="email"
             value={form.email}
             onChange={(e) => updateField("email", e.target.value)}
             className="h-11 rounded-xl border border-blue-100 px-3 outline-none ring-blue-200 focus:ring-4"
-            placeholder="you@email.com"
+            placeholder="tu@correo.com"
             autoComplete="email"
           />
         </label>
 
         <label className="grid gap-1 text-sm">
-          <span className="font-medium text-slate-700">Message</span>
+          <span className="font-medium text-slate-700">Mensaje</span>
           <textarea
             required
             value={form.message}
             onChange={(e) => updateField("message", e.target.value)}
             className="min-h-28 resize-y rounded-xl border border-blue-100 px-3 py-2 outline-none ring-blue-200 focus:ring-4"
-            placeholder="Pet type, symptoms, preferred date/time..."
+            placeholder="Tipo de mascota, síntomas, fecha/hora preferida..."
           />
         </label>
 
@@ -139,7 +139,7 @@ export function AppointmentForm() {
           disabled={isLoading}
           className="mt-1 inline-flex h-11 items-center justify-center rounded-xl bg-[var(--brand)] px-4 text-sm font-semibold text-white shadow-sm hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-60"
         >
-          {isLoading ? "Sending..." : "Send"}
+          {isLoading ? "Enviando..." : "Enviar"}
         </button>
       </div>
 
@@ -158,4 +158,3 @@ export function AppointmentForm() {
     </form>
   );
 }
-

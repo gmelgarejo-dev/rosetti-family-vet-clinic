@@ -2,11 +2,11 @@ import Link from "next/link";
 import { SITE } from "@/lib/site";
 
 const NAV = [
-  { label: "Appointment", href: "#appointment" },
-  { label: "Services", href: "#services" },
-  { label: "Prices", href: "#prices" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Cita", href: "#appointment" },
+  { label: "Servicios", href: "#services" },
+  { label: "Precios", href: "#prices" },
+  { label: "Testimonios", href: "#testimonials" },
+  { label: "Contacto", href: "#contact" },
 ] as const;
 
 export function Header() {
@@ -38,7 +38,7 @@ export function Header() {
           href="#appointment"
           className="rounded-full bg-[var(--brand)] px-4 py-2 text-sm font-semibold text-white shadow-sm hover:opacity-95"
         >
-          Book now
+          Agendar cita
         </a>
       </div>
 

@@ -21,27 +21,31 @@ export default function Home() {
             <div>
               <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-[var(--brand)]">
                 <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)]" />
-                Family veterinary clinic • București
+                Clínica veterinaria familiar • București
               </div>
               <h1 className="text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-                Calm, modern care for the pets you love.
+                Atención tranquila y moderna para las mascotas que amas.
               </h1>
               <p className="mt-4 max-w-xl text-lg leading-8 text-slate-700">
-                Transparent prices, gentle handling, and clear guidance—from
-                vaccinations to diagnostics.
+                Precios transparentes, manejo gentil y orientación clara — desde
+                vacunación hasta diagnósticos.
               </p>
 
               <div className="mt-6 grid gap-3 text-sm text-slate-700 sm:grid-cols-2">
                 <div className="rounded-2xl border border-blue-100 bg-white p-4">
-                  <div className="font-semibold text-slate-900">Same-week slots</div>
+                  <div className="font-semibold text-slate-900">
+                    Citas en la misma semana
+                  </div>
                   <div className="mt-1 text-slate-600">
-                    Fast appointments when your pet needs it.
+                    Atención rápida cuando tu mascota lo necesita.
                   </div>
                 </div>
                 <div className="rounded-2xl border border-blue-100 bg-white p-4">
-                  <div className="font-semibold text-slate-900">Clear pricing</div>
+                  <div className="font-semibold text-slate-900">
+                    Precios claros
+                  </div>
                   <div className="mt-1 text-slate-600">
-                    See services and prices before you arrive.
+                    Conoce servicios y precios antes de llegar.
                   </div>
                 </div>
               </div>
@@ -51,13 +55,13 @@ export default function Home() {
                   href={`tel:${SITE.phoneTel}`}
                   className="inline-flex h-11 items-center justify-center rounded-xl bg-[var(--brand)] px-5 text-sm font-semibold text-white shadow-sm hover:opacity-95"
                 >
-                  Call {SITE.phoneDisplay}
+                  Llamar {SITE.phoneDisplay}
                 </a>
                 <a
                   href="#services"
                   className="inline-flex h-11 items-center justify-center rounded-xl border border-blue-200 bg-white px-5 text-sm font-semibold text-[var(--brand)] hover:bg-blue-50"
                 >
-                  View services
+                  Ver servicios
                 </a>
               </div>
 
@@ -65,7 +69,7 @@ export default function Home() {
                 <div className="relative aspect-[16/8] w-full">
                   <Image
                     src="/vet/img-1.jpg"
-                    alt="Veterinary clinic"
+                    alt="Clínica veterinaria"
                     fill
                     className="object-cover"
                     priority
@@ -79,7 +83,7 @@ export default function Home() {
             <div className="lg:pl-6">
               <AppointmentForm />
               <div className="mt-4 rounded-2xl border border-blue-100 bg-blue-50 p-4 text-sm text-slate-700">
-                <div className="font-semibold text-slate-900">Address</div>
+                <div className="font-semibold text-slate-900">Dirección</div>
                 <div className="mt-1">{SITE.address}</div>
               </div>
             </div>
@@ -91,16 +95,16 @@ export default function Home() {
             <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <h2 className="text-3xl font-semibold tracking-tight text-slate-900">
-                  Services
+                  Servicios
                 </h2>
                 <p className="mt-2 max-w-2xl text-slate-700">
-                  Evidence-based care with a warm, family-friendly approach.
+                  Atención basada en evidencia con un enfoque cálido y familiar.
                 </p>
               </div>
               <div className="relative hidden h-14 w-44 overflow-hidden rounded-xl border border-blue-100 sm:block">
                 <Image
                   src="/vet/img-3.jpg"
-                  alt="Clinic detail"
+                  alt="Detalle de la clínica"
                   fill
                   className="object-cover"
                   sizes="176px"
@@ -119,10 +123,10 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-4 py-14">
             <div className="mb-8">
               <h2 className="text-3xl font-semibold tracking-tight text-slate-900">
-                Prices
+                Precios
               </h2>
               <p className="mt-2 max-w-2xl text-slate-700">
-                Transparent pricing to help you plan with confidence.
+                Precios transparentes para que planees con confianza.
               </p>
             </div>
 
@@ -130,18 +134,18 @@ export default function Home() {
               <PricingTable />
               <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
                 <div className="text-sm font-semibold text-slate-900">
-                  What’s included
+                  Qué incluye
                 </div>
                 <ul className="mt-3 grid gap-2 text-sm text-slate-700">
-                  <li>• Clear explanation of options and next steps</li>
-                  <li>• Gentle handling and stress-minimizing techniques</li>
-                  <li>• After-visit guidance for home care</li>
+                  <li>• Explicación clara de opciones y siguientes pasos</li>
+                  <li>• Manejo gentil y técnicas para reducir el estrés</li>
+                  <li>• Orientación para el cuidado en casa después de la visita</li>
                 </ul>
                 <div className="mt-5 overflow-hidden rounded-2xl border border-blue-100">
                   <div className="relative aspect-[16/10]">
                     <Image
                       src="/vet/img-5.jpg"
-                      alt="Pet care"
+                      alt="Cuidado de mascotas"
                       fill
                       className="object-cover"
                       sizes="(min-width: 1024px) 520px, 100vw"
@@ -157,10 +161,10 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-4 py-14">
             <div className="mb-8">
               <h2 className="text-3xl font-semibold tracking-tight text-slate-900">
-                Testimonials
+                Testimonios
               </h2>
               <p className="mt-2 max-w-2xl text-slate-700">
-                Trusted by pet owners across București.
+                La confianza de dueños de mascotas en București.
               </p>
             </div>
             <Testimonials />
@@ -174,21 +178,23 @@ export default function Home() {
           <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 lg:grid-cols-2 lg:items-start">
             <div>
               <h2 className="text-3xl font-semibold tracking-tight text-slate-900">
-                Contact & location
+                Contacto y ubicación
               </h2>
               <p className="mt-2 text-slate-700">
-                Visit us or call to make an appointment.
+                Visítanos o llama para agendar una cita.
               </p>
 
               <div className="mt-6 grid gap-4">
                 <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
                   <div className="text-sm font-semibold text-slate-900">
-                    Address
+                    Dirección
                   </div>
                   <div className="mt-1 text-sm text-slate-700">{SITE.address}</div>
                 </div>
                 <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
-                  <div className="text-sm font-semibold text-slate-900">Phone</div>
+                  <div className="text-sm font-semibold text-slate-900">
+                    Teléfono
+                  </div>
                   <div className="mt-1 text-sm text-slate-700">
                     <a
                       href={`tel:${SITE.phoneTel}`}
@@ -200,14 +206,14 @@ export default function Home() {
                 </div>
                 <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
                   <div className="text-sm font-semibold text-slate-900">
-                    Opening hours
+                    Horario de atención
                   </div>
                   <div className="mt-1 text-sm text-slate-700">
-                    Mon–Fri: 09:00–19:00
+                    Lun–Vie: 09:00–19:00
                     <br />
-                    Sat: 10:00–14:00
+                    Sáb: 10:00–14:00
                     <br />
-                    Sun: Closed
+                    Dom: Cerrado
                   </div>
                 </div>
               </div>
@@ -226,7 +232,8 @@ export default function Home() {
               {SITE.address}
             </div>
             <div>
-              © {new Date().getFullYear()} {SITE.name}. All rights reserved.
+              © {new Date().getFullYear()} {SITE.name}. Todos los derechos
+              reservados.
             </div>
           </div>
         </footer>

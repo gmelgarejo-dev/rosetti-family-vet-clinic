@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Rosetti Family Vet",
-  tagline: "Professional care for your family pets",
+  tagline: "Atención profesional para las mascotas de tu familia",
   phoneDisplay: "0720.123.123",
   phoneTel: "+40720123123",
   address: "Strada Maria Rosetti 26A, București 020487",
@@ -19,67 +19,67 @@ export type Service = {
 
 export const SERVICES: Service[] = [
   {
-    title: "General consultation",
-    description: "Comprehensive check-ups for dogs, cats, and small pets.",
+    title: "Consulta general",
+    description: "Revisiones completas para perros, gatos y mascotas pequeñas.",
     price: "120 RON",
   },
   {
-    title: "Vaccination",
-    description: "Core and optional vaccines, tailored by age and lifestyle.",
-    price: "from 180 RON",
+    title: "Vacunación",
+    description: "Vacunas esenciales y opcionales, según edad y estilo de vida.",
+    price: "desde 180 RON",
   },
   {
-    title: "Deworming & parasite control",
-    description: "Internal and external parasite prevention plans.",
-    price: "from 90 RON",
+    title: "Desparasitación y control de parásitos",
+    description: "Planes de prevención de parásitos internos y externos.",
+    price: "desde 90 RON",
   },
   {
-    title: "Lab tests",
-    description: "Bloodwork and rapid diagnostics with clear explanations.",
-    price: "from 160 RON",
+    title: "Análisis de laboratorio",
+    description: "Estudios de sangre y diagnósticos rápidos con explicaciones claras.",
+    price: "desde 160 RON",
   },
   {
-    title: "Microchipping",
-    description: "Microchip placement and registration guidance.",
+    title: "Microchip",
+    description: "Colocación de microchip y orientación para el registro.",
     price: "140 RON",
   },
   {
-    title: "Ultrasound",
-    description: "Gentle imaging to support accurate diagnosis.",
+    title: "Ultrasonido",
+    description: "Imagenología suave para apoyar un diagnóstico preciso.",
     price: "220 RON",
   },
 ];
 
 export const PRICING: Service[] = [
   {
-    title: "Consultation",
-    description: "General exam and care recommendations.",
+    title: "Consulta",
+    description: "Examen general y recomendaciones de cuidado.",
     price: "120 RON",
   },
   {
-    title: "Vaccination package",
-    description: "Consultation + vaccine (varies by type).",
+    title: "Paquete de vacunación",
+    description: "Consulta + vacuna (varía según el tipo).",
     price: "180–250 RON",
   },
   {
-    title: "Deworming",
-    description: "Dosage based on species and weight.",
+    title: "Desparasitación",
+    description: "Dosificación según especie y peso.",
     price: "90–140 RON",
   },
   {
-    title: "Blood tests (basic panel)",
-    description: "Baseline bloodwork for overall health.",
+    title: "Análisis de sangre (panel básico)",
+    description: "Estudios de referencia para evaluar la salud general.",
     price: "160–240 RON",
   },
   {
-    title: "Dental cleaning",
-    description: "Professional cleaning (case-dependent).",
-    price: "from 350 RON",
+    title: "Limpieza dental",
+    description: "Limpieza profesional (según el caso).",
+    price: "desde 350 RON",
   },
   {
-    title: "Spay/Neuter",
-    description: "Surgery options based on animal and size.",
-    price: "from 650 RON",
+    title: "Esterilización / castración",
+    description: "Opciones quirúrgicas según el animal y su tamaño.",
+    price: "desde 650 RON",
   },
 ];
 
@@ -93,24 +93,23 @@ export type Testimonial = {
 export const TESTIMONIALS: Testimonial[] = [
   {
     name: "Andreea Popescu",
-    role: "Cat owner",
+    role: "Dueña de gato",
     quote:
-      "Warm, calm, and extremely professional. They explained everything and our cat felt safe throughout the visit.",
+      "Cálidos, tranquilos y muy profesionales. Nos explicaron todo y nuestro gato se sintió seguro durante toda la visita.",
     imageSrc: "/reviews/rv-img-1.jpg",
   },
   {
     name: "Mihai Ionescu",
-    role: "Dog owner",
+    role: "Dueño de perro",
     quote:
-      "Transparent prices and excellent care. The team was gentle, thorough, and followed up after treatment.",
+      "Precios transparentes y excelente atención. El equipo fue gentil, minucioso y hizo seguimiento después del tratamiento.",
     imageSrc: "/reviews/rv-img-2.jpg",
   },
   {
     name: "Elena Stan",
-    role: "Family pets",
+    role: "Mascotas familiares",
     quote:
-      "We trust them with all our pets. Fast appointments, clean clinic, and clear recommendations every time.",
+      "Confiamos en ellos con todas nuestras mascotas. Citas rápidas, clínica limpia y recomendaciones claras en cada visita.",
     imageSrc: "/reviews/rv-img-3.jpg",
   },
 ];
-

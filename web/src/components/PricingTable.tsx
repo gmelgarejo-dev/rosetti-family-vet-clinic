@@ -23,8 +23,8 @@ export function PricingTable() {
         ))}
       </div>
       <div className="border-t border-blue-100 bg-blue-50 px-5 py-3 text-xs text-slate-600">
-        Prices are indicative and may vary depending on case complexity and pet
-        size.
+        Los precios son orientativos y pueden variar según la complejidad del
+        caso y el tamaño de la mascota.
       </div>
     </div>
   );

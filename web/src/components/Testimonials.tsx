@@ -13,7 +13,7 @@ export function Testimonials() {
             <div className="relative h-11 w-11 overflow-hidden rounded-full border border-blue-100">
               <Image
                 src={t.imageSrc}
-                alt={`${t.name} photo`}
+                alt={`Foto de ${t.name}`}
                 fill
                 className="object-cover"
                 sizes="44px"

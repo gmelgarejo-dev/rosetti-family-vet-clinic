@@ -15,7 +15,7 @@ export function TopBar() {
         </div>
 
         <div className="flex items-center gap-3">
-          <span className="text-slate-500">Follow us:</span>
+          <span className="text-slate-500">Síguenos:</span>
           <Link
             href={SITE.socials.facebook}
             target="_blank"

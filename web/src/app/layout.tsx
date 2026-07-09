@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Rosetti Family Vet Clinic",
+  title: "Clínica Veterinaria Familiar Rosetti",
   description:
-    "Professional family veterinary clinic in București. Services, transparent pricing, and easy appointments.",
+    "Clínica veterinaria familiar en București. Servicios, precios transparentes y citas fáciles.",
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="es">
       <body className="antialiased">{children}</body>
     </html>
   );

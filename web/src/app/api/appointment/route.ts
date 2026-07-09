@@ -55,7 +55,7 @@ export async function POST(req: Request) {
       {
         ok: false,
         error:
-          "Server is not configured for email sending. Please try again later.",
+          "El servidor no está configurado para enviar correos. Intenta más tarde.",
       },
       { status: 500 },
     );
@@ -69,7 +69,7 @@ export async function POST(req: Request) {
     payload = (await req.json()) as AppointmentPayload;
   } catch {
     return NextResponse.json(
-      { ok: false, error: "Invalid request body." },
+      { ok: false, error: "Cuerpo de solicitud inválido." },
       { status: 400 },
     );
   }
@@ -81,51 +81,51 @@ export async function POST(req: Request) {
 
   if (!name || !phone || !email || !message) {
     return NextResponse.json(
-      { ok: false, error: "Please complete all fields." },
+      { ok: false, error: "Completa todos los campos." },
       { status: 400 },
     );
   }
   if (!isLikelyEmail(email)) {
     return NextResponse.json(
-      { ok: false, error: "Please enter a valid email address." },
+      { ok: false, error: "Ingresa un correo electrónico válido." },
       { status: 400 },
     );
   }
 
-  const subject = `New appointment request — ${SITE.name}`;
+  const subject = `Nueva solicitud de cita — ${SITE.name}`;
   const text = [
-    "New appointment request",
+    "Nueva solicitud de cita",
     "",
-    `Name: ${name}`,
-    `Phone: ${phone}`,
-    `Email: ${email}`,
+    `Nombre: ${name}`,
+    `Teléfono: ${phone}`,
+    `Correo: ${email}`,
     "",
-    "Message:",
+    "Mensaje:",
     message,
     "",
-    `Address: ${SITE.address}`,
+    `Dirección: ${SITE.address}`,
   ].join("\n");
 
   const html = `
     <div style="font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.5;">
-      <h2 style="margin: 0 0 12px;">New appointment request</h2>
+      <h2 style="margin: 0 0 12px;">Nueva solicitud de cita</h2>
       <table style="border-collapse: collapse;">
-        <tr><td style="padding: 4px 12px 4px 0; font-weight: 600;">Name</td><td style="padding: 4px 0;">${escapeHtml(
+        <tr><td style="padding: 4px 12px 4px 0; font-weight: 600;">Nombre</td><td style="padding: 4px 0;">${escapeHtml(
           name,
         )}</td></tr>
-        <tr><td style="padding: 4px 12px 4px 0; font-weight: 600;">Phone</td><td style="padding: 4px 0;">${escapeHtml(
+        <tr><td style="padding: 4px 12px 4px 0; font-weight: 600;">Teléfono</td><td style="padding: 4px 0;">${escapeHtml(
           phone,
         )}</td></tr>
-        <tr><td style="padding: 4px 12px 4px 0; font-weight: 600;">Email</td><td style="padding: 4px 0;">${escapeHtml(
+        <tr><td style="padding: 4px 12px 4px 0; font-weight: 600;">Correo</td><td style="padding: 4px 0;">${escapeHtml(
           email,
         )}</td></tr>
       </table>
-      <h3 style="margin: 16px 0 8px;">Message</h3>
+      <h3 style="margin: 16px 0 8px;">Mensaje</h3>
       <pre style="white-space: pre-wrap; background: #f6f8fb; padding: 12px; border-radius: 8px; border: 1px solid #e6eefc;">${escapeHtml(
         message,
       )}</pre>
       <p style="color: #475569; font-size: 12px; margin-top: 16px;">
-        Submitted from the website. Clinic address: ${escapeHtml(SITE.address)}
+        Enviado desde el sitio web. Dirección de la clínica: ${escapeHtml(SITE.address)}
       </p>
     </div>
   `.trim();
@@ -151,7 +151,7 @@ export async function POST(req: Request) {
     console.error("Resend API error:", resendRes.status, errorBody);
 
     return NextResponse.json(
-      { ok: false, error: "Email service error. Please try again later." },
+      { ok: false, error: "Error del servicio de correo. Intenta más tarde." },
       { status: 502 },
     );
   }
